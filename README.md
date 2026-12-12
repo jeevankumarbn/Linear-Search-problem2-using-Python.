@@ -1,2 +1,9 @@
-# Linear-Search-problem2-using-Python.
-Count how many times a given element appears in the array.
+def search():
+    arr = [1, 2, 3, 2, 4, 2,]
+    n = 2
+    count = 0
+
+    for num in arr:
+        if num == n:
+            count += 1
+    print(count)
